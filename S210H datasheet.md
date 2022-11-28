@@ -1,3 +1,3 @@
 ## S210H datasheet
 
- [S210H datasheet.pdf](S210H datasheet.pdf) 
+请点击前往：[S210H datasheet](https://github.com/daliansky/SoarSea-S210H-Hackintosh/blob/main/Docs/S210H%20datasheet.pdf) 
